@@ -67,7 +67,7 @@ defmodule FlopPhoenix.MixProject do
       {:ex_doc, "== 0.40.4", only: :dev, runtime: false},
       {:ex_machina, "== 2.8.2", only: :test},
       {:excoveralls, "0.18.5", only: :test},
-      {:floki, "== 0.38.4", only: :test},
+      {:floki, "== 0.38.5", only: :test},
       {:lazy_html, "== 0.1.13", only: :test},
       {:flop, "~> 0.29.0"},
       {:jason, "1.4.5", only: [:dev, :test]},
