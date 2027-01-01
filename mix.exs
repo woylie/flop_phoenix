@@ -74,7 +74,7 @@ defmodule FlopPhoenix.MixProject do
       {:makeup_css, "0.2.3", only: :dev, runtime: false},
       {:makeup_diff, "0.1.1", only: :dev, runtime: false},
       {:makeup_eex, "2.0.2", only: :dev, runtime: false},
-      {:makeup_html, "0.2.0", only: :dev, runtime: false},
+      {:makeup_html, "== 1.0.0", only: :dev, runtime: false},
       {:phoenix, ">= 1.6.0 and < 1.9.0"},
       {:phoenix_html, "~> 4.0"},
       {:phoenix_live_view, "~> 1.1"},
